@@ -32,4 +32,8 @@ string[] filePaths = Directory.GetFiles(@"c:\MyDir\", "*.bmp",
 // returns:
 // "c:\MyDir\my-car.BMP"
 // "c:\MyDir\Friends\james.BMP"
+
+
+
+
 [Directory Management](http://www.csharp-examples.net/get-files-from-directory/)
