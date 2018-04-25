@@ -8,32 +8,33 @@ Get files from directory
 Method Directory.GetFiles returns string array with files names (full paths).
 
 [C#]
+<pre><code>
 using System.IO;
 
 string[] filePaths = Directory.GetFiles(@"c:\MyDir\");
 // returns:
 // "c:\MyDir\my-car.BMP"
 // "c:\MyDir\my-house.jpg"
-
+</code></pre>
 Get files from directory (with specified extension)
 You can specify search pattern. You can use wildcard specifiers in the search pattern, e.g. „*.bmp“ to select files with the extension or „a*“ to select files beginning with letter „a“.
 
 [C#]
+<pre><code>
 string[] filePaths = Directory.GetFiles(@"c:\MyDir\", "*.bmp");
 // returns:
 // "c:\MyDir\my-car.BMP"
-
+</code></pre>
 Get files from directory (including all subdirectories)
 If you want to search also in subfolders use parameter SearchOption.A­llDirectories.
 
 [C#]
-string[] filePaths = Directory.GetFiles(@"c:\MyDir\", "*.bmp",
-                                         SearchOption.AllDirectories);
+<pre><code>
+string[] filePaths = Directory.GetFiles(@"c:\MyDir\", "*.bmp",SearchOption.AllDirectories);
 // returns:
 // "c:\MyDir\my-car.BMP"
 // "c:\MyDir\Friends\james.BMP"
-
-
+</code></pre>
 
 
 [Directory Management](http://www.csharp-examples.net/get-files-from-directory/)
