@@ -22,5 +22,4 @@ Add 버튼을 선택한 후 클립보드에 복사된 내용을 붙여 넣는다
 터미널에 입력하여 확인한다.
 ssh -T git@github.com
 다음과 같은 메세지가 나타나면 성공!!
-Hi username! You've successfully authenticated, but GitHub does not
-# provide shell access.
+Hi username! You've successfully authenticated, but GitHub does not provide shell access.
