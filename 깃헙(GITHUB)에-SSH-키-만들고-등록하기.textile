@@ -1,0 +1,26 @@
+터미널에서 등록된 키를 확인한다.
+ls -al ~/.ssh
+
+id_rsa.pub 등이 있다. 없다면 만든적이 없는것 새로 만든다…
+
+아래와 같이 터미널에 입력하는데 이메일에 주의한다. 깃헙에 등록한 이메일을 사용한다.
+ssh-keygen -t rsa -C “your_email@example.com”
+
+비밀번호를 입력하라고 하면 비밀번호를 입력해준다.
+Enter passphrase (empty for no passphrase):
+Enter same passphrase again:
+
+새로운 키를 에이전트에 추가한다.
+eval “$(ssh-agent -s)”
+ssh-add ~/.ssh/id_rsa
+
+새로 만든 키를 클립보드에 저장한다
+pbcopy < ~/.ssh/id_rsa.pub
+이제 준비가 되었으니 github.com 에 로그인하고 Settings에 들어가 SSH Keys 메뉴를 선택한다.
+Add 버튼을 선택한 후 클립보드에 복사된 내용을 붙여 넣는다.끝~~
+
+터미널에 입력하여 확인한다.
+ssh -T git@github.com
+다음과 같은 메세지가 나타나면 성공!!
+Hi username! You've successfully authenticated, but GitHub does not
+# provide shell access.
